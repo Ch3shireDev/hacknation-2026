@@ -1,5 +1,14 @@
 # HackNation 2026
 
+Druga edycja największego w Polsce hackathonu wdrożeniowego to 24 godziny na stworzenie rozwiązań, które mogą zmienić codzienne życie milionów Polaków. Łączymy ludzi, pomysły i technologie, by odpowiadać na konkretne potrzeby państwa, miast i instytucji publicznych.
+
+- 15 wyzwań od 15 partnerów - rzeczywiste problemy sektora publicznego czekają na Twoje rozwiązanie.
+- 24 godziny wspólnej pracy - od pomysłu do projektu, przy wsparciu ekspertów i mentorów.
+- Różne kompetencje, wspólny cel - programowanie, analiza, projektowanie i wiedza branżowa. Każda perspektywa ma znaczenie.
+- Nagrody finansowe i szansa na wdrożenie - tworzymy rozwiązania z potencjałem do dalszego rozwoju po wydarzeniu.
+
+Za nami pierwsza edycja: blisko 1500 uczestników na miejscu i 437 zgłoszonych rozwiązań. Teraz czas na kolejne pomysły. Zaprogramuj z nami przyszłość Polski!
+
 ## ATTACK SURFACE INTELLIGENCE - AKADEMIA GÓRNICZO-HUTNICZA
 
 Rozbudowana infrastruktura sieciowa może skrywać wiele niewidocznych zagrożeń, czających się w jej najmniej oczywistych zakamarkach. Każda organizacja powinna znać swoją infrastrukturę równie dobrze, jak generał zna pole bitwy i możliwości swojej armii. Jak rozproszyć mgłę cyfrowej wojny, dostrzec zagrożenia, zanim uderzą, i uniknąć porażki? Jak budować cyfrowe mury obronne, by udaremnić próby ich podkopania, sforsowania czy obejścia?
@@ -38,7 +47,7 @@ Tysiące dokumentów, mnóstwo informacji i wiele różnych sposobów ich prezen
 
 ## OSINTOWY ŁAPACZ CYFROWYCH ŚLADÓW - MINISTERSTWO FINANSÓW - KRAJOWA ADMINISTRACJA SKARBOWA
 
-Krypto to nie czarna skrzynka- to dane, algorytmy i fakty.
+Krypto to nie czarna skrzynka - to dane, algorytmy i fakty.
 
 Rozkoduj z nami świat kryptowalut, rozpraw się z popularnymi mitami i wykorzystaj potencjał nowoczesnych technologii. Wesprzyj naszych analityków. Podejmujesz wyzwanie?
 
